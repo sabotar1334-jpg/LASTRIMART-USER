@@ -1,0 +1,1821 @@
+==========================================
+[2026-03-16 14:04:13] Starting: bun install
+==========================================
+[BUN] Installing dependencies...
+[0.30ms] ".env"
+bun install v1.3.10 (30e609e0)
+
++ @tailwindcss/postcss@4.1.18
++ @types/react@19.2.8
++ @types/react-dom@19.2.3
++ bun-types@1.3.6
++ eslint@9.39.2
++ eslint-config-next@16.1.3
++ tailwindcss@4.1.18
++ tw-animate-css@1.4.0
++ typescript@5.9.3
++ @dnd-kit/core@6.3.1
++ @dnd-kit/sortable@10.0.0
++ @dnd-kit/utilities@3.2.2
++ @hookform/resolvers@5.2.2
++ @mdxeditor/editor@3.52.3
++ @prisma/client@6.19.2
++ @radix-ui/react-accordion@1.2.12
++ @radix-ui/react-alert-dialog@1.1.15
++ @radix-ui/react-aspect-ratio@1.1.8
++ @radix-ui/react-avatar@1.1.11
++ @radix-ui/react-checkbox@1.3.3
++ @radix-ui/react-collapsible@1.1.12
++ @radix-ui/react-context-menu@2.2.16
++ @radix-ui/react-dialog@1.1.15
++ @radix-ui/react-dropdown-menu@2.1.16
++ @radix-ui/react-hover-card@1.1.15
++ @radix-ui/react-label@2.1.8
++ @radix-ui/react-menubar@1.1.16
++ @radix-ui/react-navigation-menu@1.2.14
++ @radix-ui/react-popover@1.1.15
++ @radix-ui/react-progress@1.1.8
++ @radix-ui/react-radio-group@1.3.8
++ @radix-ui/react-scroll-area@1.2.10
++ @radix-ui/react-select@2.2.6
++ @radix-ui/react-separator@1.1.8
++ @radix-ui/react-slider@1.3.6
++ @radix-ui/react-slot@1.2.4
++ @radix-ui/react-switch@1.2.6
++ @radix-ui/react-tabs@1.1.13
++ @radix-ui/react-toast@1.2.15
++ @radix-ui/react-toggle@1.1.10
++ @radix-ui/react-toggle-group@1.1.11
++ @radix-ui/react-tooltip@1.2.8
++ @reactuses/core@6.1.9
++ @tanstack/react-query@5.90.19
++ @tanstack/react-table@8.21.3
++ class-variance-authority@0.7.1
++ clsx@2.1.1
++ cmdk@1.1.1
++ date-fns@4.1.0
++ embla-carousel-react@8.6.0
++ framer-motion@12.26.2
++ input-otp@1.4.2
++ lucide-react@0.525.0
++ next@16.1.3
++ next-auth@4.24.13
++ next-intl@4.7.0
++ next-themes@0.4.6
++ prisma@6.19.2
++ react@19.2.3
++ react-day-picker@9.13.0
++ react-dom@19.2.3
++ react-hook-form@7.71.1
++ react-markdown@10.1.0
++ react-resizable-panels@3.0.6
++ react-syntax-highlighter@15.6.6
++ recharts@2.15.4
++ sharp@0.34.5
++ sonner@2.0.7
++ tailwind-merge@3.4.0
++ tailwindcss-animate@1.0.7
++ uuid@11.1.0
++ vaul@1.1.2
++ z-ai-web-dev-sdk@0.0.17
++ zod@4.3.5
++ zustand@5.0.10
+
+827 packages installed [10.22s]
+==========================================
+[2026-03-16 14:04:23] Completed: bun install
+[LOG] Step: bun install | Duration: 10s
+==========================================
+
+==========================================
+[2026-03-16 14:04:23] Starting: bun run db:push
+==========================================
+[BUN] Setting up database...
+$ prisma db push
+Environment variables loaded from .env
+Prisma schema loaded from prisma/schema.prisma
+Datasource "db": SQLite database "custom.db" at "file:/home/z/my-project/db/custom.db"
+
+SQLite database custom.db created at file:/home/z/my-project/db/custom.db
+
+🚀  Your database is now in sync with your Prisma schema. Done in 14ms
+
+Running generate... (Use --skip-generate to skip the generators)
+[2K[1A[2K[GRunning generate... - Prisma Client
+[2K[1A[2K[G✔ Generated Prisma Client (v6.19.2) to ./node_modules/@prisma/client in 62ms
+┌─────────────────────────────────────────────────────────┐
+│  Update available 6.19.2 -> 7.5.0                       │
+│                                                         │
+│  This is a major update - please follow the guide at    │
+│  https://pris.ly/d/major-version-upgrade                │
+│                                                         │
+│  Run the following to update                            │
+│    npm i --save-dev prisma@latest                       │
+│    npm i @prisma/client@latest                          │
+└─────────────────────────────────────────────────────────┘
+
+==========================================
+[2026-03-16 14:04:24] Completed: bun run db:push
+[LOG] Step: bun run db:push | Duration: 1s
+==========================================
+
+==========================================
+[2026-03-16 14:04:24] Starting: Starting Next.js dev server
+==========================================
+[BUN] Starting development server...
+==========================================
+$ next dev -p 3000 2>&1 | tee dev.log
+[2026-03-16 14:04:24] Completed: Starting Next.js dev server
+[LOG] Step: Starting Next.js dev server | Duration: 0s
+==========================================
+
+==========================================
+[2026-03-16 14:04:24] Starting: Waiting for Next.js dev server
+==========================================
+Waiting for Next.js dev server to be ready on localhost:3000...
+Attempt 1/60: Next.js dev server not ready yet, waiting...
+▲ Next.js 16.1.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://21.0.4.206:3000
+- Environments: .env
+
+✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+
+  We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+  The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+  	- include was updated to add '.next/dev/types/**/*.ts'
+
+  The following mandatory changes were made to your tsconfig.json:
+
+  	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+
+✓ Ready in 778ms
+ GET / 200 in 2.7s (compile: 2.5s, render: 144ms)
+Next.js dev server is ready!
+==========================================
+ GET / 200 in 2.7s (compile: 2.5s, render: 213ms)
+[2026-03-16 14:04:28] Completed: Waiting for Next.js dev server
+[LOG] Step: Waiting for Next.js dev server | Duration: 4s
+==========================================
+
+==========================================
+[2026-03-16 14:04:28] Starting: Health check
+==========================================
+[BUN] Performing health check...
+ GET / 200 in 28ms (compile: 2ms, render: 26ms)
+[BUN] Health check passed
+==========================================
+[2026-03-16 14:04:28] Completed: Health check
+[LOG] Step: Health check | Duration: 0s
+==========================================
+
+==========================================
+[2026-03-16 14:04:28] Starting: Starting mini-services
+==========================================
+Found mini-services directory, scanning for sub-services...
+Mini-services startup completed. Started 0 service(s).
+==========================================
+[2026-03-16 14:04:28] Completed: Starting mini-services
+[LOG] Step: Starting mini-services | Duration: 0s
+==========================================
+
+Next.js dev server is running in background (PID: 326).
+Use 'kill 326' to stop it.
+ GET / 200 in 40ms (compile: 3ms, render: 37ms)
+ GET / 200 in 34ms (compile: 3ms, render: 32ms)
+ GET / 200 in 53ms (compile: 30ms, render: 23ms)
+ GET / 200 in 16ms (compile: 2ms, render: 13ms)
+ GET / 200 in 17ms (compile: 2ms, render: 15ms)
+ GET / 200 in 90ms (compile: 3ms, render: 87ms)
+ GET / 200 in 90ms (compile: 15ms, render: 75ms)
+ GET / 200 in 59ms (compile: 3ms, render: 56ms)
+ GET / 200 in 59ms (compile: 13ms, render: 46ms)
+ GET / 200 in 59ms (compile: 26ms, render: 33ms)
+ GET / 200 in 18ms (compile: 2ms, render: 16ms)
+ GET / 200 in 16ms (compile: 2ms, render: 14ms)
+ GET / 200 in 73ms (compile: 2ms, render: 71ms)
+ GET / 200 in 73ms (compile: 17ms, render: 56ms)
+ GET / 200 in 45ms (compile: 2ms, render: 43ms)
+ GET / 200 in 44ms (compile: 13ms, render: 31ms)
+ GET / 200 in 21ms (compile: 1791µs, render: 19ms)
+ GET / 200 in 13ms (compile: 1907µs, render: 12ms)
+ GET / 200 in 96ms (compile: 1919µs, render: 94ms)
+ GET / 200 in 84ms (compile: 1827µs, render: 82ms)
+ GET / 200 in 65ms (compile: 16ms, render: 49ms)
+ GET / 200 in 66ms (compile: 4ms, render: 62ms)
+ GET / 200 in 65ms (compile: 39ms, render: 26ms)
+ GET / 200 in 15ms (compile: 1565µs, render: 14ms)
+ GET / 200 in 87ms (compile: 2ms, render: 85ms)
+ GET / 200 in 87ms (compile: 13ms, render: 74ms)
+ GET / 200 in 61ms (compile: 18ms, render: 43ms)
+ GET / 200 in 62ms (compile: 4ms, render: 58ms)
+ GET / 200 in 60ms (compile: 42ms, render: 18ms)
+ GET / 200 in 62ms (compile: 31ms, render: 31ms)
+ GET / 200 in 85ms (compile: 2ms, render: 83ms)
+ GET / 200 in 85ms (compile: 14ms, render: 71ms)
+ GET / 200 in 59ms (compile: 16ms, render: 43ms)
+ GET / 200 in 58ms (compile: 40ms, render: 19ms)
+ GET / 200 in 60ms (compile: 4ms, render: 57ms)
+ GET / 200 in 60ms (compile: 28ms, render: 32ms)
+ GET / 200 in 78ms (compile: 1920µs, render: 76ms)
+ GET / 200 in 64ms (compile: 3ms, render: 60ms)
+ GET / 200 in 64ms (compile: 14ms, render: 50ms)
+ GET / 200 in 63ms (compile: 35ms, render: 28ms)
+ GET / 200 in 64ms (compile: 24ms, render: 40ms)
+ GET / 200 in 64ms (compile: 46ms, render: 18ms)
+ GET / 200 in 86ms (compile: 2ms, render: 83ms)
+ GET / 200 in 71ms (compile: 3ms, render: 67ms)
+ GET / 200 in 70ms (compile: 36ms, render: 34ms)
+ GET / 200 in 70ms (compile: 48ms, render: 22ms)
+ GET / 200 in 71ms (compile: 14ms, render: 57ms)
+ GET / 200 in 71ms (compile: 25ms, render: 46ms)
+ GET / 200 in 72ms (compile: 15ms, render: 57ms)
+ GET / 200 in 73ms (compile: 3ms, render: 70ms)
+ GET / 200 in 72ms (compile: 25ms, render: 47ms)
+ GET / 200 in 37ms (compile: 3ms, render: 34ms)
+ GET / 200 in 36ms (compile: 12ms, render: 24ms)
+ GET / 200 in 36ms (compile: 23ms, render: 14ms)
+ GET / 200 in 89ms (compile: 31ms, render: 58ms)
+ GET / 200 in 90ms (compile: 16ms, render: 74ms)
+ GET / 200 in 92ms (compile: 4ms, render: 88ms)
+ GET / 200 in 45ms (compile: 16ms, render: 29ms)
+ GET / 200 in 46ms (compile: 3ms, render: 43ms)
+ GET / 200 in 45ms (compile: 29ms, render: 17ms)
+ GET / 200 in 62ms (compile: 30ms, render: 32ms)
+ GET / 200 in 64ms (compile: 4ms, render: 61ms)
+ GET / 200 in 64ms (compile: 17ms, render: 47ms)
+ GET / 200 in 64ms (compile: 43ms, render: 21ms)
+✓ Compiled in 213ms
+ GET / 200 in 58ms (compile: 37ms, render: 21ms)
+⚠ Fast Refresh had to perform a full reload when ./src/app/page.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+⚠ Cross origin request detected from preview-chat-ac376da3-bd4a-4e5e-89b6-cdeb6eaae9b7.space.z.ai to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET / 200 in 90ms (compile: 2ms, render: 87ms)
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Product`.`id` FROM `main`.`Product` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+prisma:query BEGIN IMMEDIATE
+prisma:query INSERT INTO `main`.`Product` (`id`, `name`, `price`, `originalPrice`, `category`, `description`, `imageUrl1`, `imageUrl2`, `isActive`, `createdAt`, `updatedAt`) VALUES (?,?,?,?,?,?,?,?,?,?,?), (?,?,?,?,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,?,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,?,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?), (?,?,?,null,?,?,?,?,?,?,?)
+prisma:query COMMIT
+prisma:query INSERT INTO `main`.`OperationalSetting` (`id`, `isOpen`, `messages`, `schedule`) VALUES (?,?,?,?) RETURNING `id` AS `id`, `isOpen` AS `isOpen`, `messages` AS `messages`, `schedule` AS `schedule`
+prisma:query INSERT INTO `main`.`DeliveryZone` (`id`, `zoneData`) VALUES (?,?) RETURNING `id` AS `id`, `zoneData` AS `zoneData`
+ GET /api/seed 200 in 331ms (compile: 291ms, render: 40ms)
+ GET /api/products 200 in 176ms (compile: 113ms, render: 63ms)
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`name`, `main`.`Product`.`price`, `main`.`Product`.`originalPrice`, `main`.`Product`.`category`, `main`.`Product`.`description`, `main`.`Product`.`imageUrl1`, `main`.`Product`.`imageUrl2`, `main`.`Product`.`imageUrl3`, `main`.`Product`.`isActive`, `main`.`Product`.`createdAt`, `main`.`Product`.`updatedAt` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? ORDER BY `main`.`Product`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`category` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/categories 200 in 194ms (compile: 130ms, render: 64ms)
+ GET /api/delivery-zone 200 in 196ms (compile: 160ms, render: 36ms)
+prisma:query SELECT `main`.`OperationalSetting`.`id`, `main`.`OperationalSetting`.`isOpen`, `main`.`OperationalSetting`.`messages`, `main`.`OperationalSetting`.`schedule` FROM `main`.`OperationalSetting` WHERE (`main`.`OperationalSetting`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 138ms (compile: 122ms, render: 16ms)
+✓ Compiled in 115ms
+ GET / 200 in 61ms (compile: 34ms, render: 26ms)
+prisma:query SELECT 1
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Product`.`id` FROM `main`.`Product` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+ GET /api/seed 200 in 7ms (compile: 1878µs, render: 6ms)
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`name`, `main`.`Product`.`price`, `main`.`Product`.`originalPrice`, `main`.`Product`.`category`, `main`.`Product`.`description`, `main`.`Product`.`imageUrl1`, `main`.`Product`.`imageUrl2`, `main`.`Product`.`imageUrl3`, `main`.`Product`.`isActive`, `main`.`Product`.`createdAt`, `main`.`Product`.`updatedAt` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? ORDER BY `main`.`Product`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/products 200 in 7ms (compile: 1653µs, render: 5ms)
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`category` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? LIMIT ? OFFSET ?
+ GET /api/categories 200 in 6ms (compile: 1782µs, render: 4ms)
+ GET /api/operational 200 in 6ms (compile: 1262µs, render: 4ms)
+prisma:query SELECT `main`.`OperationalSetting`.`id`, `main`.`OperationalSetting`.`isOpen`, `main`.`OperationalSetting`.`messages`, `main`.`OperationalSetting`.`schedule` FROM `main`.`OperationalSetting` WHERE (`main`.`OperationalSetting`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 5ms (compile: 1201µs, render: 4ms)
+ GET / 200 in 95ms (compile: 3ms, render: 93ms)
+prisma:query SELECT 1
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Product`.`id` FROM `main`.`Product` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+ GET /api/seed 200 in 7ms (compile: 1842µs, render: 5ms)
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`category` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? LIMIT ? OFFSET ?
+ GET /api/categories 200 in 11ms (compile: 4ms, render: 6ms)
+ GET /api/products 200 in 11ms (compile: 7ms, render: 5ms)
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`name`, `main`.`Product`.`price`, `main`.`Product`.`originalPrice`, `main`.`Product`.`category`, `main`.`Product`.`description`, `main`.`Product`.`imageUrl1`, `main`.`Product`.`imageUrl2`, `main`.`Product`.`imageUrl3`, `main`.`Product`.`isActive`, `main`.`Product`.`createdAt`, `main`.`Product`.`updatedAt` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? ORDER BY `main`.`Product`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`OperationalSetting`.`id`, `main`.`OperationalSetting`.`isOpen`, `main`.`OperationalSetting`.`messages`, `main`.`OperationalSetting`.`schedule` FROM `main`.`OperationalSetting` WHERE (`main`.`OperationalSetting`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 5ms (compile: 1329µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 5ms (compile: 1463µs, render: 4ms)
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Product`.`id` FROM `main`.`Product` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+ GET /api/seed 200 in 6ms (compile: 1939µs, render: 4ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`name`, `main`.`Product`.`price`, `main`.`Product`.`originalPrice`, `main`.`Product`.`category`, `main`.`Product`.`description`, `main`.`Product`.`imageUrl1`, `main`.`Product`.`imageUrl2`, `main`.`Product`.`imageUrl3`, `main`.`Product`.`isActive`, `main`.`Product`.`createdAt`, `main`.`Product`.`updatedAt` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? ORDER BY `main`.`Product`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/products 200 in 7ms (compile: 1993µs, render: 5ms)
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`category` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? LIMIT ? OFFSET ?
+ GET /api/categories 200 in 6ms (compile: 1829µs, render: 4ms)
+prisma:query SELECT `main`.`OperationalSetting`.`id`, `main`.`OperationalSetting`.`isOpen`, `main`.`OperationalSetting`.`messages`, `main`.`OperationalSetting`.`schedule` FROM `main`.`OperationalSetting` WHERE (`main`.`OperationalSetting`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 6ms (compile: 1993µs, render: 4ms)
+ GET / 200 in 35ms (compile: 2ms, render: 33ms)
+prisma:query SELECT 1
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Product`.`id` FROM `main`.`Product` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+ GET /api/seed 200 in 7ms (compile: 1992µs, render: 5ms)
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`name`, `main`.`Product`.`price`, `main`.`Product`.`originalPrice`, `main`.`Product`.`category`, `main`.`Product`.`description`, `main`.`Product`.`imageUrl1`, `main`.`Product`.`imageUrl2`, `main`.`Product`.`imageUrl3`, `main`.`Product`.`isActive`, `main`.`Product`.`createdAt`, `main`.`Product`.`updatedAt` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? ORDER BY `main`.`Product`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/products 200 in 7ms (compile: 2ms, render: 5ms)
+ GET /api/categories 200 in 13ms (compile: 3ms, render: 10ms)
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`category` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`OperationalSetting`.`id`, `main`.`OperationalSetting`.`isOpen`, `main`.`OperationalSetting`.`messages`, `main`.`OperationalSetting`.`schedule` FROM `main`.`OperationalSetting` WHERE (`main`.`OperationalSetting`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 14ms (compile: 5ms, render: 9ms)
+ GET /api/operational 200 in 15ms (compile: 8ms, render: 7ms)
+✓ Compiled in 626ms
+ GET / 200 in 87ms (compile: 56ms, render: 31ms)
+(node:347) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ GET /api/operational 200 in 616ms (compile: 446ms, render: 170ms)
+ GET / 200 in 83ms (compile: 2ms, render: 81ms)
+ GET /api/seed 200 in 88ms (compile: 74ms, render: 14ms)
+prisma:query SELECT 1
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Product`.`id` FROM `main`.`Product` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`category` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? LIMIT ? OFFSET ?
+ GET /api/categories 200 in 147ms (compile: 69ms, render: 77ms)
+ GET /api/products 200 in 153ms (compile: 106ms, render: 47ms)
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`name`, `main`.`Product`.`price`, `main`.`Product`.`originalPrice`, `main`.`Product`.`category`, `main`.`Product`.`description`, `main`.`Product`.`imageUrl1`, `main`.`Product`.`imageUrl2`, `main`.`Product`.`imageUrl3`, `main`.`Product`.`isActive`, `main`.`Product`.`createdAt`, `main`.`Product`.`updatedAt` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? ORDER BY `main`.`Product`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 150ms (compile: 1762µs, render: 149ms)
+ GET /api/delivery-zone 200 in 152ms (compile: 136ms, render: 16ms)
+ GET / 200 in 36ms (compile: 2ms, render: 34ms)
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Product`.`id` FROM `main`.`Product` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+ GET /api/seed 200 in 6ms (compile: 1709µs, render: 5ms)
+ GET /api/delivery-zone 200 in 12ms (compile: 1900µs, render: 10ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`category` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? LIMIT ? OFFSET ?
+ GET /api/categories 200 in 13ms (compile: 5ms, render: 8ms)
+ GET /api/products 200 in 10ms (compile: 5ms, render: 5ms)
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`name`, `main`.`Product`.`price`, `main`.`Product`.`originalPrice`, `main`.`Product`.`category`, `main`.`Product`.`description`, `main`.`Product`.`imageUrl1`, `main`.`Product`.`imageUrl2`, `main`.`Product`.`imageUrl3`, `main`.`Product`.`isActive`, `main`.`Product`.`createdAt`, `main`.`Product`.`updatedAt` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? ORDER BY `main`.`Product`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/operational 200 in 42ms (compile: 2ms, render: 40ms)
+ GET / 200 in 33ms (compile: 2ms, render: 31ms)
+ GET /api/operational 200 in 45ms (compile: 2ms, render: 42ms)
+ GET / 200 in 35ms (compile: 2ms, render: 33ms)
+prisma:query SELECT 1
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Product`.`id` FROM `main`.`Product` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+ GET /api/seed 200 in 7ms (compile: 3ms, render: 4ms)
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`category` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? LIMIT ? OFFSET ?
+ GET /api/categories 200 in 6ms (compile: 1722µs, render: 5ms)
+ GET /api/delivery-zone 200 in 13ms (compile: 6ms, render: 7ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`name`, `main`.`Product`.`price`, `main`.`Product`.`originalPrice`, `main`.`Product`.`category`, `main`.`Product`.`description`, `main`.`Product`.`imageUrl1`, `main`.`Product`.`imageUrl2`, `main`.`Product`.`imageUrl3`, `main`.`Product`.`isActive`, `main`.`Product`.`createdAt`, `main`.`Product`.`updatedAt` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? ORDER BY `main`.`Product`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/products 200 in 11ms (compile: 5ms, render: 6ms)
+ GET /api/operational 200 in 41ms (compile: 2ms, render: 39ms)
+ GET / 200 in 39ms (compile: 2ms, render: 36ms)
+ GET /api/seed 200 in 7ms (compile: 2ms, render: 5ms)
+prisma:query SELECT 1
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Product`.`id` FROM `main`.`Product` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`name`, `main`.`Product`.`price`, `main`.`Product`.`originalPrice`, `main`.`Product`.`category`, `main`.`Product`.`description`, `main`.`Product`.`imageUrl1`, `main`.`Product`.`imageUrl2`, `main`.`Product`.`imageUrl3`, `main`.`Product`.`isActive`, `main`.`Product`.`createdAt`, `main`.`Product`.`updatedAt` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? ORDER BY `main`.`Product`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /api/products 200 in 11ms (compile: 2ms, render: 8ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 8ms (compile: 1885µs, render: 6ms)
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`category` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? LIMIT ? OFFSET ?
+ GET /api/categories 200 in 9ms (compile: 5ms, render: 3ms)
+ GET /api/operational 200 in 41ms (compile: 3ms, render: 38ms)
+ GET / 200 in 31ms (compile: 1803µs, render: 29ms)
+ GET /api/seed 200 in 7ms (compile: 1724µs, render: 5ms)
+prisma:query SELECT 1
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`Product`.`id` FROM `main`.`Product` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+ GET /api/delivery-zone 200 in 6ms (compile: 2ms, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/products 200 in 7ms (compile: 1600µs, render: 6ms)
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`name`, `main`.`Product`.`price`, `main`.`Product`.`originalPrice`, `main`.`Product`.`category`, `main`.`Product`.`description`, `main`.`Product`.`imageUrl1`, `main`.`Product`.`imageUrl2`, `main`.`Product`.`imageUrl3`, `main`.`Product`.`isActive`, `main`.`Product`.`createdAt`, `main`.`Product`.`updatedAt` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? ORDER BY `main`.`Product`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`category` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? LIMIT ? OFFSET ?
+ GET /api/categories 200 in 5ms (compile: 1246µs, render: 4ms)
+ GET /api/operational 200 in 42ms (compile: 3ms, render: 39ms)
+ GET /api/products 200 in 297ms (compile: 84ms, render: 213ms)
+ GET /api/categories 200 in 304ms (compile: 71ms, render: 233ms)
+ GET /api/banners 200 in 173ms (compile: 132ms, render: 41ms)
+ GET / 200 in 38ms (compile: 2ms, render: 35ms)
+prisma:query SELECT 1
+ GET /api/seed 200 in 45ms (compile: 36ms, render: 9ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 5ms (compile: 1171µs, render: 4ms)
+ GET /api/operational 200 in 40ms (compile: 1932µs, render: 38ms)
+ GET /api/categories 200 in 70ms (compile: 2ms, render: 67ms)
+ GET /api/products 200 in 74ms (compile: 5ms, render: 69ms)
+ GET / 200 in 29ms (compile: 1985µs, render: 27ms)
+prisma:query SELECT 1
+ GET /api/seed 200 in 7ms (compile: 2ms, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 9ms (compile: 5ms, render: 4ms)
+ GET /api/operational 200 in 44ms (compile: 5ms, render: 38ms)
+ GET /api/products 200 in 68ms (compile: 1831µs, render: 66ms)
+ GET /api/categories 200 in 80ms (compile: 2ms, render: 77ms)
+ GET / 200 in 30ms (compile: 1996µs, render: 28ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 7ms (compile: 1900µs, render: 5ms)
+ GET /api/delivery-zone 200 in 15ms (compile: 7ms, render: 8ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 43ms (compile: 2ms, render: 41ms)
+ GET /api/products 200 in 69ms (compile: 6ms, render: 63ms)
+ GET /api/categories 200 in 68ms (compile: 1296µs, render: 67ms)
+✓ Compiled in 208ms
+⚠ ./src/app/page.tsx:400:24
+Module not found: Can't resolve 'leaflet'
+[0m [90m 398 |[39m     
+ [90m 399 |[39m     [36mtry[39m {
+[31m[1m>[22m[39m[90m 400 |[39m       [36mconst[39m [33mL[39m [33m=[39m ([36mawait[39m [36mimport[39m([32m'leaflet'[39m))[33m.[39m[36mdefault[39m[33m;[39m
+ [90m     |[39m                        [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 401 |[39m       
+ [90m 402 |[39m       [36mif[39m (leafletMapRef[33m.[39mcurrent) {
+ [90m 403 |[39m         [90m// Remove existing marker[39m[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⚠ ./src/app/page.tsx:325:13
+Module not found: Can't resolve 'leaflet/dist/leaflet.css'
+[0m [90m 323 |[39m       [90m// Dynamically import Leaflet[39m
+ [90m 324 |[39m       [36mconst[39m [33mL[39m [33m=[39m ([36mawait[39m [36mimport[39m([32m'leaflet'[39m))[33m.[39m[36mdefault[39m[33m;[39m
+[31m[1m>[22m[39m[90m 325 |[39m       [36mawait[39m [36mimport[39m([32m'leaflet/dist/leaflet.css'[39m)[33m;[39m
+ [90m     |[39m             [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 326 |[39m       
+ [90m 327 |[39m       [90m// Set default icon[39m
+ [90m 328 |[39m       [36mdelete[39m ([33mL[39m[33m.[39m[33mIcon[39m[33m.[39m[33mDefault[39m[33m.[39mprototype [36mas[39m unknown [36mas[39m { _getIconUrl[33m?[39m[33m:[39m string })[33m.[39m_getIconUrl[33m;[39m[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+ GET / 200 in 136ms (compile: 98ms, render: 38ms)
+⚠ ./src/app/page.tsx:400:24
+Module not found: Can't resolve 'leaflet'
+[0m [90m 398 |[39m     
+ [90m 399 |[39m     [36mtry[39m {
+[31m[1m>[22m[39m[90m 400 |[39m       [36mconst[39m [33mL[39m [33m=[39m ([36mawait[39m [36mimport[39m([32m'leaflet'[39m))[33m.[39m[36mdefault[39m[33m;[39m
+ [90m     |[39m                        [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 401 |[39m       
+ [90m 402 |[39m       [36mif[39m (leafletMapRef[33m.[39mcurrent) {
+ [90m 403 |[39m         [90m// Remove existing marker[39m[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⚠ ./src/app/page.tsx:325:13
+Module not found: Can't resolve 'leaflet/dist/leaflet.css'
+[0m [90m 323 |[39m       [90m// Dynamically import Leaflet[39m
+ [90m 324 |[39m       [36mconst[39m [33mL[39m [33m=[39m ([36mawait[39m [36mimport[39m([32m'leaflet'[39m))[33m.[39m[36mdefault[39m[33m;[39m
+[31m[1m>[22m[39m[90m 325 |[39m       [36mawait[39m [36mimport[39m([32m'leaflet/dist/leaflet.css'[39m)[33m;[39m
+ [90m     |[39m             [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 326 |[39m       
+ [90m 327 |[39m       [90m// Set default icon[39m
+ [90m 328 |[39m       [36mdelete[39m ([33mL[39m[33m.[39m[33mIcon[39m[33m.[39m[33mDefault[39m[33m.[39mprototype [36mas[39m unknown [36mas[39m { _getIconUrl[33m?[39m[33m:[39m string })[33m.[39m_getIconUrl[33m;[39m[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 22ms (compile: 16ms, render: 6ms)
+⚠ ./src/app/page.tsx:400:24
+Module not found: Can't resolve 'leaflet'
+[0m [90m 398 |[39m     
+ [90m 399 |[39m     [36mtry[39m {
+[31m[1m>[22m[39m[90m 400 |[39m       [36mconst[39m [33mL[39m [33m=[39m ([36mawait[39m [36mimport[39m([32m'leaflet'[39m))[33m.[39m[36mdefault[39m[33m;[39m
+ [90m     |[39m                        [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 401 |[39m       
+ [90m 402 |[39m       [36mif[39m (leafletMapRef[33m.[39mcurrent) {
+ [90m 403 |[39m         [90m// Remove existing marker[39m[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⚠ ./src/app/page.tsx:325:13
+Module not found: Can't resolve 'leaflet/dist/leaflet.css'
+[0m [90m 323 |[39m       [90m// Dynamically import Leaflet[39m
+ [90m 324 |[39m       [36mconst[39m [33mL[39m [33m=[39m ([36mawait[39m [36mimport[39m([32m'leaflet'[39m))[33m.[39m[36mdefault[39m[33m;[39m
+[31m[1m>[22m[39m[90m 325 |[39m       [36mawait[39m [36mimport[39m([32m'leaflet/dist/leaflet.css'[39m)[33m;[39m
+ [90m     |[39m             [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 326 |[39m       
+ [90m 327 |[39m       [90m// Set default icon[39m
+ [90m 328 |[39m       [36mdelete[39m ([33mL[39m[33m.[39m[33mIcon[39m[33m.[39m[33mDefault[39m[33m.[39mprototype [36mas[39m unknown [36mas[39m { _getIconUrl[33m?[39m[33m:[39m string })[33m.[39m_getIconUrl[33m;[39m[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+ GET /api/products 200 in 96ms (compile: 21ms, render: 74ms)
+⚠ ./src/app/page.tsx:400:24
+Module not found: Can't resolve 'leaflet'
+[0m [90m 398 |[39m     
+ [90m 399 |[39m     [36mtry[39m {
+[31m[1m>[22m[39m[90m 400 |[39m       [36mconst[39m [33mL[39m [33m=[39m ([36mawait[39m [36mimport[39m([32m'leaflet'[39m))[33m.[39m[36mdefault[39m[33m;[39m
+ [90m     |[39m                        [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 401 |[39m       
+ [90m 402 |[39m       [36mif[39m (leafletMapRef[33m.[39mcurrent) {
+ [90m 403 |[39m         [90m// Remove existing marker[39m[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⚠ ./src/app/page.tsx:325:13
+Module not found: Can't resolve 'leaflet/dist/leaflet.css'
+[0m [90m 323 |[39m       [90m// Dynamically import Leaflet[39m
+ [90m 324 |[39m       [36mconst[39m [33mL[39m [33m=[39m ([36mawait[39m [36mimport[39m([32m'leaflet'[39m))[33m.[39m[36mdefault[39m[33m;[39m
+[31m[1m>[22m[39m[90m 325 |[39m       [36mawait[39m [36mimport[39m([32m'leaflet/dist/leaflet.css'[39m)[33m;[39m
+ [90m     |[39m             [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 326 |[39m       
+ [90m 327 |[39m       [90m// Set default icon[39m
+ [90m 328 |[39m       [36mdelete[39m ([33mL[39m[33m.[39m[33mIcon[39m[33m.[39m[33mDefault[39m[33m.[39mprototype [36mas[39m unknown [36mas[39m { _getIconUrl[33m?[39m[33m:[39m string })[33m.[39m_getIconUrl[33m;[39m[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+ GET /api/categories 200 in 84ms (compile: 21ms, render: 63ms)
+⚠ ./src/app/page.tsx:400:24
+Module not found: Can't resolve 'leaflet'
+[0m [90m 398 |[39m     
+ [90m 399 |[39m     [36mtry[39m {
+[31m[1m>[22m[39m[90m 400 |[39m       [36mconst[39m [33mL[39m [33m=[39m ([36mawait[39m [36mimport[39m([32m'leaflet'[39m))[33m.[39m[36mdefault[39m[33m;[39m
+ [90m     |[39m                        [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 401 |[39m       
+ [90m 402 |[39m       [36mif[39m (leafletMapRef[33m.[39mcurrent) {
+ [90m 403 |[39m         [90m// Remove existing marker[39m[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⚠ ./src/app/page.tsx:325:13
+Module not found: Can't resolve 'leaflet/dist/leaflet.css'
+[0m [90m 323 |[39m       [90m// Dynamically import Leaflet[39m
+ [90m 324 |[39m       [36mconst[39m [33mL[39m [33m=[39m ([36mawait[39m [36mimport[39m([32m'leaflet'[39m))[33m.[39m[36mdefault[39m[33m;[39m
+[31m[1m>[22m[39m[90m 325 |[39m       [36mawait[39m [36mimport[39m([32m'leaflet/dist/leaflet.css'[39m)[33m;[39m
+ [90m     |[39m             [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 326 |[39m       
+ [90m 327 |[39m       [90m// Set default icon[39m
+ [90m 328 |[39m       [36mdelete[39m ([33mL[39m[33m.[39m[33mIcon[39m[33m.[39m[33mDefault[39m[33m.[39mprototype [36mas[39m unknown [36mas[39m { _getIconUrl[33m?[39m[33m:[39m string })[33m.[39m_getIconUrl[33m;[39m[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 20ms (compile: 15ms, render: 5ms)
+⚠ ./src/app/page.tsx:400:24
+Module not found: Can't resolve 'leaflet'
+[0m [90m 398 |[39m     
+ [90m 399 |[39m     [36mtry[39m {
+[31m[1m>[22m[39m[90m 400 |[39m       [36mconst[39m [33mL[39m [33m=[39m ([36mawait[39m [36mimport[39m([32m'leaflet'[39m))[33m.[39m[36mdefault[39m[33m;[39m
+ [90m     |[39m                        [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 401 |[39m       
+ [90m 402 |[39m       [36mif[39m (leafletMapRef[33m.[39mcurrent) {
+ [90m 403 |[39m         [90m// Remove existing marker[39m[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⚠ ./src/app/page.tsx:325:13
+Module not found: Can't resolve 'leaflet/dist/leaflet.css'
+[0m [90m 323 |[39m       [90m// Dynamically import Leaflet[39m
+ [90m 324 |[39m       [36mconst[39m [33mL[39m [33m=[39m ([36mawait[39m [36mimport[39m([32m'leaflet'[39m))[33m.[39m[36mdefault[39m[33m;[39m
+[31m[1m>[22m[39m[90m 325 |[39m       [36mawait[39m [36mimport[39m([32m'leaflet/dist/leaflet.css'[39m)[33m;[39m
+ [90m     |[39m             [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 326 |[39m       
+ [90m 327 |[39m       [90m// Set default icon[39m
+ [90m 328 |[39m       [36mdelete[39m ([33mL[39m[33m.[39m[33mIcon[39m[33m.[39m[33mDefault[39m[33m.[39mprototype [36mas[39m unknown [36mas[39m { _getIconUrl[33m?[39m[33m:[39m string })[33m.[39m_getIconUrl[33m;[39m[0m
+
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+ GET /api/operational 200 in 52ms (compile: 12ms, render: 40ms)
+✓ Compiled in 1087ms
+ GET / 200 in 89ms (compile: 60ms, render: 28ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 8ms (compile: 3ms, render: 5ms)
+ GET /api/delivery-zone 200 in 7ms (compile: 2ms, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 40ms (compile: 1687µs, render: 39ms)
+ GET /api/products 200 in 67ms (compile: 4ms, render: 63ms)
+ GET /api/categories 200 in 71ms (compile: 3ms, render: 68ms)
+✓ Compiled in 290ms
+✓ Compiled in 255ms
+ GET / 200 in 83ms (compile: 56ms, render: 27ms)
+prisma:query SELECT 1
+ GET /api/seed 200 in 6ms (compile: 1750µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/categories 200 in 68ms (compile: 2ms, render: 66ms)
+ GET /api/products 200 in 73ms (compile: 1566µs, render: 71ms)
+ GET /api/operational 200 in 42ms (compile: 2ms, render: 39ms)
+ GET /api/delivery-zone 200 in 26ms (compile: 2ms, render: 24ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/products 200 in 72ms (compile: 3ms, render: 69ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 7ms (compile: 2ms, render: 5ms)
+ GET / 200 in 95ms (compile: 2ms, render: 93ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1848µs, render: 4ms)
+ GET /api/delivery-zone 200 in 10ms (compile: 6ms, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 40ms (compile: 1513µs, render: 39ms)
+ GET /api/products 200 in 72ms (compile: 2ms, render: 70ms)
+ GET /api/categories 200 in 76ms (compile: 2ms, render: 74ms)
+ GET / 200 in 31ms (compile: 2ms, render: 29ms)
+prisma:query SELECT 1
+ GET /api/seed 200 in 7ms (compile: 2ms, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 6ms (compile: 1825µs, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 39ms (compile: 1181µs, render: 38ms)
+ GET /api/products 200 in 68ms (compile: 2ms, render: 65ms)
+ GET /api/categories 200 in 76ms (compile: 5ms, render: 71ms)
+ GET / 200 in 28ms (compile: 1801µs, render: 27ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 7ms (compile: 1899µs, render: 5ms)
+ GET /api/delivery-zone 200 in 8ms (compile: 2ms, render: 6ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 43ms (compile: 4ms, render: 39ms)
+ GET /api/products 200 in 69ms (compile: 5ms, render: 64ms)
+ GET /api/categories 200 in 76ms (compile: 8ms, render: 68ms)
+✓ Compiled in 237ms
+ GET / 200 in 165ms (compile: 59ms, render: 107ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1817µs, render: 5ms)
+ GET /api/products 200 in 66ms (compile: 1622µs, render: 65ms)
+ GET /api/categories 200 in 65ms (compile: 1604µs, render: 63ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 8ms (compile: 2ms, render: 6ms)
+ GET /api/operational 200 in 42ms (compile: 1979µs, render: 40ms)
+ GET /api/seed 200 in 9ms (compile: 1935µs, render: 7ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 5ms (compile: 1424µs, render: 4ms)
+ GET /api/operational 200 in 40ms (compile: 1885µs, render: 38ms)
+ GET /api/products 200 in 66ms (compile: 3ms, render: 63ms)
+ GET /api/categories 200 in 66ms (compile: 1816µs, render: 64ms)
+ GET / 200 in 41ms (compile: 3ms, render: 37ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 7ms (compile: 1875µs, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 13ms (compile: 2ms, render: 11ms)
+ GET /api/operational 200 in 44ms (compile: 5ms, render: 39ms)
+ GET /api/categories 200 in 70ms (compile: 1963µs, render: 68ms)
+ GET /api/products 200 in 72ms (compile: 8ms, render: 64ms)
+ GET / 200 in 32ms (compile: 2ms, render: 30ms)
+ GET /api/seed 200 in 6ms (compile: 1783µs, render: 4ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 9ms (compile: 1708µs, render: 7ms)
+ GET /api/operational 200 in 42ms (compile: 4ms, render: 38ms)
+ GET /api/categories 200 in 73ms (compile: 5ms, render: 67ms)
+ GET /api/products 200 in 140ms (compile: 2ms, render: 138ms)
+ GET / 200 in 35ms (compile: 2ms, render: 33ms)
+prisma:query SELECT 1
+ GET /api/seed 200 in 6ms (compile: 1852µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 5ms (compile: 1115µs, render: 4ms)
+ GET /api/operational 200 in 41ms (compile: 1275µs, render: 40ms)
+ GET /api/products 200 in 116ms (compile: 2ms, render: 113ms)
+ GET /api/categories 200 in 205ms (compile: 1355µs, render: 204ms)
+✓ Compiled in 137ms
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 8ms (compile: 1837µs, render: 6ms)
+ GET /api/products 200 in 62ms (compile: 1891µs, render: 60ms)
+ GET /api/operational 200 in 41ms (compile: 1401µs, render: 40ms)
+ GET /api/delivery-zone 200 in 10ms (compile: 3ms, render: 8ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 11ms (compile: 6ms, render: 5ms)
+ GET /api/categories 200 in 131ms (compile: 1851µs, render: 129ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 10ms (compile: 2ms, render: 8ms)
+ GET /api/products 200 in 65ms (compile: 3ms, render: 62ms)
+ GET /api/operational 200 in 60ms (compile: 5ms, render: 55ms)
+ GET /api/categories 200 in 68ms (compile: 4ms, render: 63ms)
+✓ Compiled in 197ms
+prisma:query SELECT 1
+ GET /api/seed 200 in 6ms (compile: 1679µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/products 200 in 63ms (compile: 1661µs, render: 61ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 5ms (compile: 1607µs, render: 4ms)
+ GET /api/delivery-zone 200 in 7ms (compile: 1886µs, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 41ms (compile: 2ms, render: 39ms)
+ GET /api/categories 200 in 62ms (compile: 5ms, render: 58ms)
+ GET /api/products 200 in 57ms (compile: 1752µs, render: 56ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 5ms (compile: 1501µs, render: 3ms)
+ GET /api/operational 200 in 41ms (compile: 1635µs, render: 39ms)
+ GET /api/categories 200 in 58ms (compile: 1279µs, render: 57ms)
+ GET / 200 in 188ms (compile: 59ms, render: 128ms)
+ GET / 200 in 41ms (compile: 3ms, render: 38ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 7ms (compile: 1890µs, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 6ms (compile: 1487µs, render: 5ms)
+ GET /api/operational 200 in 42ms (compile: 1711µs, render: 40ms)
+ GET /api/categories 200 in 67ms (compile: 1695µs, render: 65ms)
+ GET /api/products 200 in 69ms (compile: 1571µs, render: 67ms)
+✓ Compiled in 147ms
+prisma:query SELECT 1
+ GET /api/seed 200 in 6ms (compile: 1930µs, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1923µs, render: 4ms)
+ GET /api/products 200 in 60ms (compile: 2ms, render: 58ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 5ms (compile: 1643µs, render: 3ms)
+ GET /api/operational 200 in 41ms (compile: 1330µs, render: 39ms)
+ GET /api/categories 200 in 61ms (compile: 1495µs, render: 60ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 5ms (compile: 1592µs, render: 4ms)
+ GET /api/operational 200 in 41ms (compile: 1227µs, render: 40ms)
+ GET /api/products 200 in 58ms (compile: 1672µs, render: 56ms)
+ GET /api/categories 200 in 75ms (compile: 1532µs, render: 74ms)
+✓ Compiled in 195ms
+prisma:query SELECT 1
+ GET /api/seed 200 in 8ms (compile: 3ms, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 7ms (compile: 2ms, render: 4ms)
+ GET /api/products 200 in 65ms (compile: 2ms, render: 63ms)
+ GET /api/delivery-zone 200 in 13ms (compile: 5ms, render: 8ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 42ms (compile: 1991µs, render: 40ms)
+ GET /api/products 200 in 58ms (compile: 2ms, render: 56ms)
+ GET /api/categories 200 in 62ms (compile: 1383µs, render: 60ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 6ms (compile: 1851µs, render: 4ms)
+ GET /api/operational 200 in 41ms (compile: 1726µs, render: 39ms)
+ GET /api/categories 200 in 61ms (compile: 1641µs, render: 59ms)
+ GET / 200 in 165ms (compile: 60ms, render: 104ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1865µs, render: 4ms)
+ GET /api/delivery-zone 200 in 10ms (compile: 1947µs, render: 8ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 44ms (compile: 5ms, render: 40ms)
+ GET /api/products 200 in 62ms (compile: 1776µs, render: 60ms)
+ GET /api/categories 200 in 82ms (compile: 1819µs, render: 80ms)
+==========================================
+[2026-03-17 10:19:08] Starting: bun install
+==========================================
+[BUN] Installing dependencies...
+[0.09ms] ".env"
+bun install v1.3.10 (30e609e0)
+
+312 packages installed [1468.00ms]
+==========================================
+[2026-03-17 10:19:10] Completed: bun install
+[LOG] Step: bun install | Duration: 2s
+==========================================
+
+==========================================
+[2026-03-17 10:19:10] Starting: bun run db:push
+==========================================
+[BUN] Setting up database...
+$ prisma db push
+Environment variables loaded from .env
+Prisma schema loaded from prisma/schema.prisma
+Datasource "db": SQLite database "custom.db" at "file:/home/z/my-project/db/custom.db"
+
+The database is already in sync with the Prisma schema.
+
+Running generate... (Use --skip-generate to skip the generators)
+[2K[1A[2K[GRunning generate... - Prisma Client
+[2K[1A[2K[G✔ Generated Prisma Client (v6.19.2) to ./node_modules/@prisma/client in 82ms
+
+==========================================
+[2026-03-17 10:19:11] Completed: bun run db:push
+[LOG] Step: bun run db:push | Duration: 1s
+==========================================
+
+==========================================
+[2026-03-17 10:19:11] Starting: Starting Next.js dev server
+==========================================
+[BUN] Starting development server...
+==========================================
+$ next dev -p 3000 2>&1 | tee dev.log
+[2026-03-17 10:19:11] Completed: Starting Next.js dev server
+[LOG] Step: Starting Next.js dev server | Duration: 0s
+==========================================
+
+==========================================
+[2026-03-17 10:19:11] Starting: Waiting for Next.js dev server
+==========================================
+Waiting for Next.js dev server to be ready on localhost:3000...
+Attempt 1/60: Next.js dev server not ready yet, waiting...
+▲ Next.js 16.1.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://21.0.7.13:3000
+- Environments: .env
+
+✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+✓ Ready in 848ms
+ GET / 200 in 3.1s (compile: 2.9s, render: 155ms)
+Next.js dev server is ready!
+==========================================
+ GET / 200 in 2.2s (compile: 2.0s, render: 227ms)
+[2026-03-17 10:19:15] Completed: Waiting for Next.js dev server
+[LOG] Step: Waiting for Next.js dev server | Duration: 4s
+==========================================
+
+==========================================
+[2026-03-17 10:19:15] Starting: Health check
+==========================================
+[BUN] Performing health check...
+ GET / 200 in 30ms (compile: 2ms, render: 28ms)
+[BUN] Health check passed
+==========================================
+[2026-03-17 10:19:16] Completed: Health check
+[LOG] Step: Health check | Duration: 0s
+==========================================
+
+==========================================
+[2026-03-17 10:19:16] Starting: Starting mini-services
+==========================================
+Found mini-services directory, scanning for sub-services...
+Mini-services startup completed. Started 0 service(s).
+==========================================
+[2026-03-17 10:19:16] Completed: Starting mini-services
+[LOG] Step: Starting mini-services | Duration: 0s
+==========================================
+
+Next.js dev server is running in background (PID: 276).
+Use 'kill 276' to stop it.
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 660ms (compile: 627ms, render: 33ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 145ms (compile: 137ms, render: 8ms)
+(node:303) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ GET /api/products 200 in 776ms (compile: 462ms, render: 315ms)
+ GET /api/categories 200 in 799ms (compile: 492ms, render: 307ms)
+ GET /api/operational 200 in 802ms (compile: 522ms, render: 280ms)
+ GET / 200 in 38ms (compile: 3ms, render: 35ms)
+ GET /api/seed 200 in 9ms (compile: 2ms, render: 6ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 12ms (compile: 2ms, render: 10ms)
+ GET /api/operational 200 in 44ms (compile: 3ms, render: 40ms)
+ GET /api/products 200 in 69ms (compile: 6ms, render: 63ms)
+ GET /api/categories 200 in 95ms (compile: 3ms, render: 92ms)
+ GET / 200 in 38ms (compile: 3ms, render: 36ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 7ms (compile: 2ms, render: 5ms)
+ GET /api/delivery-zone 200 in 13ms (compile: 4ms, render: 9ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 44ms (compile: 1968µs, render: 42ms)
+ GET /api/categories 200 in 284ms (compile: 7ms, render: 278ms)
+ GET /api/products 200 in 355ms (compile: 7ms, render: 347ms)
+ GET / 200 in 35ms (compile: 3ms, render: 32ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1841µs, render: 4ms)
+ GET /api/delivery-zone 200 in 8ms (compile: 1706µs, render: 6ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 43ms (compile: 1967µs, render: 41ms)
+ GET /api/products 200 in 279ms (compile: 6ms, render: 274ms)
+ GET /api/categories 200 in 339ms (compile: 4ms, render: 335ms)
+✓ Compiled in 152ms
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 7ms (compile: 1923µs, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1850µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 5ms (compile: 1208µs, render: 3ms)
+ GET /api/categories 200 in 69ms (compile: 2ms, render: 66ms)
+ GET /api/operational 200 in 68ms (compile: 5ms, render: 63ms)
+ GET /api/products 200 in 81ms (compile: 1427µs, render: 79ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 5ms (compile: 1695µs, render: 4ms)
+ GET /api/categories 200 in 59ms (compile: 1633µs, render: 57ms)
+ GET /api/operational 200 in 55ms (compile: 1464µs, render: 54ms)
+ GET /api/products 200 in 63ms (compile: 8ms, render: 56ms)
+✓ Compiled in 145ms
+prisma:query SELECT 1
+ GET /api/seed 200 in 5ms (compile: 1520µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 7ms (compile: 1587µs, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/products 200 in 58ms (compile: 1958µs, render: 56ms)
+ GET /api/delivery-zone 200 in 7ms (compile: 1659µs, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/categories 200 in 55ms (compile: 1320µs, render: 53ms)
+ GET /api/operational 200 in 40ms (compile: 1471µs, render: 39ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 5ms (compile: 1560µs, render: 4ms)
+ GET /api/products 200 in 56ms (compile: 1524µs, render: 54ms)
+ GET /api/categories 200 in 60ms (compile: 1320µs, render: 58ms)
+ GET /api/operational 200 in 42ms (compile: 2ms, render: 40ms)
+✓ Compiled in 182ms
+prisma:query SELECT 1
+ GET /api/seed 200 in 5ms (compile: 1707µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/products 200 in 57ms (compile: 1655µs, render: 55ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 2ms, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 6ms (compile: 1737µs, render: 4ms)
+ GET /api/operational 200 in 46ms (compile: 1953µs, render: 44ms)
+ GET /api/categories 200 in 59ms (compile: 1861µs, render: 57ms)
+ GET /api/products 200 in 60ms (compile: 2ms, render: 58ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 7ms (compile: 2ms, render: 5ms)
+ GET /api/operational 200 in 42ms (compile: 1744µs, render: 40ms)
+ GET /api/categories 200 in 55ms (compile: 1983µs, render: 53ms)
+ GET / 200 in 169ms (compile: 59ms, render: 110ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1958µs, render: 4ms)
+ GET /api/delivery-zone 200 in 8ms (compile: 4ms, render: 3ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 43ms (compile: 2ms, render: 41ms)
+ GET /api/categories 200 in 57ms (compile: 2ms, render: 55ms)
+ GET /api/products 200 in 64ms (compile: 2ms, render: 62ms)
+ GET / 200 in 45ms (compile: 7ms, render: 38ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 9ms (compile: 2ms, render: 7ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 20ms (compile: 3ms, render: 16ms)
+ GET /api/categories 200 in 65ms (compile: 8ms, render: 57ms)
+ GET /api/operational 200 in 66ms (compile: 11ms, render: 55ms)
+ GET /api/products 200 in 78ms (compile: 14ms, render: 64ms)
+ GET / 200 in 39ms (compile: 2ms, render: 37ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 7ms (compile: 2ms, render: 5ms)
+ GET /api/delivery-zone 200 in 10ms (compile: 5ms, render: 6ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/products 200 in 64ms (compile: 2ms, render: 62ms)
+ GET /api/categories 200 in 73ms (compile: 1882µs, render: 71ms)
+ GET /api/operational 200 in 63ms (compile: 1548µs, render: 61ms)
+ GET / 200 in 41ms (compile: 3ms, render: 38ms)
+prisma:query SELECT 1
+ GET /api/seed 200 in 7ms (compile: 2ms, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 6ms (compile: 1495µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/products 200 in 62ms (compile: 1714µs, render: 60ms)
+ GET /api/categories 200 in 61ms (compile: 2ms, render: 59ms)
+ GET /api/operational 200 in 53ms (compile: 3ms, render: 50ms)
+✓ Compiled in 210ms
+ GET / 200 in 155ms (compile: 54ms, render: 101ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 7ms (compile: 1955µs, render: 5ms)
+ GET /api/products 200 in 56ms (compile: 1680µs, render: 55ms)
+ GET /api/categories 200 in 55ms (compile: 1507µs, render: 54ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 5ms (compile: 1545µs, render: 4ms)
+ GET /api/operational 200 in 42ms (compile: 2ms, render: 40ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1814µs, render: 4ms)
+ GET /api/products 200 in 57ms (compile: 2ms, render: 55ms)
+ GET /api/categories 200 in 63ms (compile: 1800µs, render: 62ms)
+ GET /api/operational 200 in 41ms (compile: 1835µs, render: 39ms)
+ GET /api/delivery-zone 200 in 6ms (compile: 1542µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 5ms (compile: 1551µs, render: 3ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 7ms (compile: 4ms, render: 3ms)
+ GET /api/products 200 in 52ms (compile: 1971µs, render: 50ms)
+ GET /api/categories 200 in 60ms (compile: 4ms, render: 55ms)
+ GET /api/operational 200 in 54ms (compile: 1588µs, render: 52ms)
+ GET / 200 in 41ms (compile: 3ms, render: 38ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 8ms (compile: 2ms, render: 6ms)
+ GET /api/operational 200 in 45ms (compile: 3ms, render: 42ms)
+ GET /api/products 200 in 61ms (compile: 3ms, render: 59ms)
+ GET /api/categories 200 in 69ms (compile: 1518µs, render: 67ms)
+ GET /api/delivery-zone 200 in 8ms (compile: 2ms, render: 6ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 37ms (compile: 4ms, render: 34ms)
+ GET /api/seed 200 in 7ms (compile: 1928µs, render: 5ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 7ms (compile: 2ms, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/categories 200 in 61ms (compile: 2ms, render: 59ms)
+ GET /api/operational 200 in 63ms (compile: 1787µs, render: 62ms)
+ GET /api/products 200 in 70ms (compile: 2ms, render: 67ms)
+ GET / 200 in 30ms (compile: 1937µs, render: 28ms)
+prisma:query SELECT 1
+ GET /api/seed 200 in 7ms (compile: 2ms, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 12ms (compile: 3ms, render: 9ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/products 200 in 60ms (compile: 3ms, render: 57ms)
+ GET /api/categories 200 in 62ms (compile: 7ms, render: 55ms)
+ GET /api/operational 200 in 52ms (compile: 1369µs, render: 51ms)
+✓ Compiled in 188ms
+ GET / 200 in 106ms (compile: 65ms, render: 41ms)
+ GET / 200 in 20ms (compile: 2ms, render: 18ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 7ms (compile: 1918µs, render: 5ms)
+ GET /api/delivery-zone 200 in 10ms (compile: 5ms, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/categories 200 in 57ms (compile: 2ms, render: 55ms)
+ GET /api/operational 200 in 51ms (compile: 2ms, render: 49ms)
+ GET /api/products 200 in 56ms (compile: 1705µs, render: 55ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1947µs, render: 4ms)
+ GET /api/delivery-zone 200 in 8ms (compile: 4ms, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/categories 200 in 54ms (compile: 3ms, render: 52ms)
+ GET /api/products 200 in 61ms (compile: 1821µs, render: 59ms)
+ GET /api/operational 200 in 53ms (compile: 1352µs, render: 52ms)
+✓ Compiled in 174ms
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 7ms (compile: 2ms, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 2ms, render: 4ms)
+ GET /api/operational 200 in 44ms (compile: 2ms, render: 42ms)
+ GET /api/operational 200 in 42ms (compile: 2ms, render: 40ms)
+ GET /api/products 200 in 58ms (compile: 2ms, render: 56ms)
+ GET /api/categories 200 in 62ms (compile: 2ms, render: 59ms)
+ GET /api/delivery-zone 200 in 29ms (compile: 22ms, render: 7ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 6ms (compile: 1516µs, render: 4ms)
+ GET /api/categories 200 in 56ms (compile: 1891µs, render: 54ms)
+ GET /api/products 200 in 58ms (compile: 2ms, render: 55ms)
+✓ Compiled in 129ms
+⨯ ./src/app/page.tsx:1571:1
+Ecmascript file had an error
+[0m [90m 1569 |[39m
+ [90m 1570 |[39m [90m// Main export with Suspense wrapper[39m
+[31m[1m>[22m[39m[90m 1571 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mPage[39m() {
+ [90m      |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+[31m[1m>[22m[39m[90m 1572 |[39m   [36mreturn[39m (
+ [90m      |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+[31m[1m>[22m[39m[90m 1573 |[39m     [33m<[39m[33mSuspense[39m fallback[33m=[39m{[33m<[39m[33mLastriMartLoading[39m [33m/[39m[33m>[39m}[33m>[39m
+ [90m      |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+[31m[1m>[22m[39m[90m 1574 |[39m       [33m<[39m[33mLastriMart[39m [33m/[39m[33m>[39m
+ [90m      |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+[31m[1m>[22m[39m[90m 1575 |[39m     [33m<[39m[33m/[39m[33mSuspense[39m[33m>[39m
+ [90m      |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+[31m[1m>[22m[39m[90m 1576 |[39m   )[33m;[39m
+ [90m      |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+[31m[1m>[22m[39m[90m 1577 |[39m }
+ [90m      |[39m [31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 1578 |[39m[0m
+
+the name `default` is exported multiple times
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+
+ GET / 500 in 1214ms (compile: 1098ms, render: 116ms)
+✓ Compiled in 138ms
+ GET / 200 in 173ms (compile: 58ms, render: 115ms)
+⚠ Cross origin request detected from preview-chat-ac376da3-bd4a-4e5e-89b6-cdeb6eaae9b7.space.z.ai to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET / 200 in 17ms (compile: 2ms, render: 15ms)
+ GET /api/seed 200 in 8ms (compile: 1989µs, render: 6ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 6ms (compile: 1938µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/products 200 in 58ms (compile: 1706µs, render: 57ms)
+ GET /api/categories 200 in 59ms (compile: 1511µs, render: 58ms)
+ GET /api/operational 200 in 52ms (compile: 3ms, render: 49ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 5ms (compile: 1757µs, render: 4ms)
+ GET /api/delivery-zone 200 in 10ms (compile: 1906µs, render: 8ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/categories 200 in 58ms (compile: 5ms, render: 52ms)
+ GET /api/operational 200 in 49ms (compile: 2ms, render: 47ms)
+ GET /api/products 200 in 60ms (compile: 5ms, render: 55ms)
+⚠ Fast Refresh had to perform a full reload when ./src/app/page.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET / 200 in 44ms (compile: 1954µs, render: 42ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1665µs, render: 5ms)
+ GET /api/delivery-zone 200 in 11ms (compile: 5ms, render: 6ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/categories 200 in 55ms (compile: 3ms, render: 52ms)
+ GET /api/products 200 in 65ms (compile: 2ms, render: 62ms)
+ GET /api/operational 200 in 66ms (compile: 7ms, render: 58ms)
+ GET /?product=-d0d19699105e4478ac76 200 in 14ms (compile: 2ms, render: 11ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1710µs, render: 4ms)
+ GET /api/delivery-zone 200 in 6ms (compile: 1536µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/products 200 in 57ms (compile: 1946µs, render: 55ms)
+ GET /api/categories 200 in 67ms (compile: 5ms, render: 62ms)
+ GET /api/operational 200 in 54ms (compile: 2ms, render: 52ms)
+ GET / 200 in 21ms (compile: 3ms, render: 18ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 7ms (compile: 2ms, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 14ms (compile: 9ms, render: 5ms)
+ GET /api/products 200 in 62ms (compile: 3ms, render: 60ms)
+ GET /api/categories 200 in 65ms (compile: 3ms, render: 62ms)
+ GET /api/operational 200 in 66ms (compile: 6ms, render: 60ms)
+ GET /?product=-4bf2ee02c7d24cf598d4 200 in 16ms (compile: 2ms, render: 14ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 9ms (compile: 4ms, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 9ms (compile: 5ms, render: 4ms)
+ GET /api/categories 200 in 55ms (compile: 2ms, render: 53ms)
+ GET /api/products 200 in 68ms (compile: 6ms, render: 62ms)
+ GET /api/operational 200 in 60ms (compile: 1825µs, render: 58ms)
+ GET / 200 in 14ms (compile: 2ms, render: 12ms)
+prisma:query SELECT 1
+ GET /api/seed 200 in 6ms (compile: 1675µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 5ms (compile: 1373µs, render: 4ms)
+ GET /api/categories 200 in 57ms (compile: 1951µs, render: 55ms)
+ GET /api/products 200 in 61ms (compile: 1939µs, render: 59ms)
+ GET /api/operational 200 in 62ms (compile: 4ms, render: 57ms)
+ GET /?product=-4bf2ee02c7d24cf598d4 200 in 36ms (compile: 2ms, render: 33ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1918µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 9ms (compile: 5ms, render: 4ms)
+ GET /api/operational 200 in 42ms (compile: 3ms, render: 39ms)
+ GET /api/categories 200 in 60ms (compile: 6ms, render: 53ms)
+ GET /api/products 200 in 65ms (compile: 2ms, render: 63ms)
+ GET / 200 in 31ms (compile: 1968µs, render: 29ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 5ms (compile: 1574µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 9ms (compile: 5ms, render: 4ms)
+ GET /api/products 200 in 57ms (compile: 1878µs, render: 55ms)
+ GET /api/categories 200 in 64ms (compile: 1876µs, render: 62ms)
+ GET /api/operational 200 in 47ms (compile: 1460µs, render: 45ms)
+ GET / 200 in 13ms (compile: 1646µs, render: 11ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1703µs, render: 4ms)
+ GET /api/delivery-zone 200 in 14ms (compile: 3ms, render: 11ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/categories 200 in 58ms (compile: 5ms, render: 53ms)
+ GET /api/products 200 in 69ms (compile: 8ms, render: 61ms)
+ GET /api/operational 200 in 57ms (compile: 2ms, render: 55ms)
+ GET /?product=-4bf2ee02c7d24cf598d4 200 in 30ms (compile: 1861µs, render: 28ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 2ms, render: 4ms)
+ GET /api/delivery-zone 200 in 7ms (compile: 1603µs, render: 6ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/categories 200 in 54ms (compile: 1861µs, render: 52ms)
+ GET /api/operational 200 in 50ms (compile: 1710µs, render: 49ms)
+ GET /api/products 200 in 54ms (compile: 4ms, render: 51ms)
+ GET / 200 in 14ms (compile: 2ms, render: 11ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 2ms, render: 4ms)
+ GET /api/delivery-zone 200 in 20ms (compile: 9ms, render: 11ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/categories 200 in 58ms (compile: 3ms, render: 55ms)
+ GET /api/operational 200 in 56ms (compile: 6ms, render: 50ms)
+ GET /api/products 200 in 61ms (compile: 4ms, render: 57ms)
+ GET /?product=-4525df45d1894831b671 200 in 13ms (compile: 1953µs, render: 11ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1973µs, render: 4ms)
+ GET /api/products 200 in 55ms (compile: 1706µs, render: 53ms)
+ GET /api/operational 200 in 40ms (compile: 1634µs, render: 38ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 6ms (compile: 1963µs, render: 4ms)
+ GET /api/categories 200 in 52ms (compile: 1713µs, render: 50ms)
+ GET / 200 in 13ms (compile: 1747µs, render: 12ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1877µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 6ms (compile: 1725µs, render: 4ms)
+ GET /api/products 200 in 56ms (compile: 2ms, render: 54ms)
+ GET /api/categories 200 in 56ms (compile: 1732µs, render: 55ms)
+ GET /api/operational 200 in 41ms (compile: 2ms, render: 39ms)
+ GET /?product=-1b5bace66ca9428b87b7 200 in 12ms (compile: 1860µs, render: 11ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 5ms (compile: 1689µs, render: 4ms)
+ GET /api/delivery-zone 200 in 5ms (compile: 1560µs, render: 3ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/products 200 in 55ms (compile: 1744µs, render: 53ms)
+ GET /api/operational 200 in 42ms (compile: 2ms, render: 40ms)
+ GET /api/categories 200 in 69ms (compile: 10ms, render: 59ms)
+ GET / 200 in 21ms (compile: 3ms, render: 17ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 8ms (compile: 2ms, render: 6ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 11ms (compile: 7ms, render: 4ms)
+ GET /api/operational 200 in 43ms (compile: 3ms, render: 40ms)
+ GET /api/categories 200 in 65ms (compile: 6ms, render: 59ms)
+ GET /api/products 200 in 67ms (compile: 2ms, render: 65ms)
+ GET / 200 in 33ms (compile: 2ms, render: 30ms)
+ GET /api/seed 200 in 7ms (compile: 1787µs, render: 5ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 5ms (compile: 1502µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 42ms (compile: 3ms, render: 40ms)
+ GET /api/products 200 in 54ms (compile: 1939µs, render: 52ms)
+ GET /api/categories 200 in 60ms (compile: 1195µs, render: 59ms)
+ GET /?product=-29fd05615a1740069b12 200 in 13ms (compile: 1948µs, render: 11ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1705µs, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 5ms (compile: 1529µs, render: 4ms)
+ GET /api/operational 200 in 41ms (compile: 1643µs, render: 39ms)
+ GET /api/products 200 in 58ms (compile: 1241µs, render: 57ms)
+ GET /api/categories 200 in 57ms (compile: 1304µs, render: 56ms)
+ GET / 200 in 36ms (compile: 2ms, render: 34ms)
+ GET /api/seed 200 in 7ms (compile: 1953µs, render: 5ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 4ms (compile: 1055µs, render: 3ms)
+ GET /api/products 200 in 55ms (compile: 1878µs, render: 53ms)
+ GET /api/categories 200 in 59ms (compile: 1958µs, render: 57ms)
+ GET /api/operational 200 in 55ms (compile: 1139µs, render: 54ms)
+ GET / 200 in 35ms (compile: 3ms, render: 32ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 7ms (compile: 2ms, render: 5ms)
+ GET /api/delivery-zone 200 in 8ms (compile: 1966µs, render: 6ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/products 200 in 62ms (compile: 2ms, render: 59ms)
+ GET /api/categories 200 in 63ms (compile: 2ms, render: 61ms)
+ GET /api/operational 200 in 52ms (compile: 3ms, render: 49ms)
+ GET /?product=-29fd05615a1740069b12 200 in 32ms (compile: 2ms, render: 30ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1795µs, render: 4ms)
+ GET /api/delivery-zone 200 in 5ms (compile: 1768µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/products 200 in 56ms (compile: 1791µs, render: 54ms)
+ GET /api/categories 200 in 63ms (compile: 4ms, render: 59ms)
+ GET /api/operational 200 in 58ms (compile: 1201µs, render: 57ms)
+ GET / 200 in 17ms (compile: 2ms, render: 15ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 5ms (compile: 1686µs, render: 3ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 4ms (compile: 1090µs, render: 3ms)
+ GET /api/categories 200 in 53ms (compile: 1719µs, render: 51ms)
+ GET /api/products 200 in 63ms (compile: 4ms, render: 59ms)
+ GET /api/operational 200 in 57ms (compile: 1151µs, render: 56ms)
+ GET / 200 in 29ms (compile: 2ms, render: 27ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 7ms (compile: 2ms, render: 4ms)
+ GET /api/delivery-zone 200 in 6ms (compile: 1805µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 42ms (compile: 3ms, render: 40ms)
+ GET /api/products 200 in 59ms (compile: 5ms, render: 53ms)
+ GET /api/categories 200 in 61ms (compile: 1413µs, render: 59ms)
+ GET / 200 in 32ms (compile: 1987µs, render: 30ms)
+prisma:query SELECT 1
+ GET /api/seed 200 in 5ms (compile: 1575µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 4ms (compile: 1124µs, render: 3ms)
+ GET /api/categories 200 in 52ms (compile: 1614µs, render: 51ms)
+ GET /api/products 200 in 57ms (compile: 1707µs, render: 56ms)
+ GET /api/operational 200 in 55ms (compile: 1167µs, render: 54ms)
+ GET / 200 in 36ms (compile: 2ms, render: 34ms)
+prisma:query SELECT 1
+ GET /api/seed 200 in 7ms (compile: 2ms, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 5ms (compile: 1357µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/categories 200 in 59ms (compile: 2ms, render: 57ms)
+ GET /api/operational 200 in 59ms (compile: 5ms, render: 53ms)
+ GET /api/products 200 in 56ms (compile: 3ms, render: 53ms)
+ GET / 200 in 31ms (compile: 2ms, render: 29ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 7ms (compile: 3ms, render: 4ms)
+ GET /api/delivery-zone 200 in 12ms (compile: 5ms, render: 7ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 42ms (compile: 1985µs, render: 40ms)
+ GET /api/categories 200 in 54ms (compile: 2ms, render: 52ms)
+ GET /api/products 200 in 59ms (compile: 5ms, render: 55ms)
+ GET /?product=-bd36e8a40c7c49189190 200 in 12ms (compile: 2ms, render: 10ms)
+ GET /api/seed 200 in 6ms (compile: 1851µs, render: 4ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/products 200 in 59ms (compile: 1712µs, render: 57ms)
+ GET /api/categories 200 in 53ms (compile: 1609µs, render: 51ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 9ms (compile: 5ms, render: 3ms)
+ GET /api/operational 200 in 41ms (compile: 2ms, render: 39ms)
+ GET / 200 in 12ms (compile: 1947µs, render: 11ms)
+ GET /api/seed 200 in 6ms (compile: 1575µs, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 8ms (compile: 2ms, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/categories 200 in 55ms (compile: 3ms, render: 52ms)
+ GET /api/products 200 in 61ms (compile: 5ms, render: 56ms)
+ GET /api/operational 200 in 55ms (compile: 1247µs, render: 54ms)
+ GET / 200 in 42ms (compile: 3ms, render: 39ms)
+ GET /api/seed 200 in 7ms (compile: 1832µs, render: 5ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 6ms (compile: 1449µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/products 200 in 64ms (compile: 2ms, render: 62ms)
+ GET /api/categories 200 in 77ms (compile: 8ms, render: 69ms)
+ GET /api/operational 200 in 63ms (compile: 3ms, render: 60ms)
+ GET / 200 in 42ms (compile: 3ms, render: 40ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 7ms (compile: 2ms, render: 5ms)
+ GET /api/delivery-zone 200 in 8ms (compile: 1827µs, render: 6ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/categories 200 in 60ms (compile: 1847µs, render: 58ms)
+ GET /api/operational 200 in 55ms (compile: 1451µs, render: 53ms)
+ GET /api/products 200 in 58ms (compile: 4ms, render: 54ms)
+ GET / 200 in 41ms (compile: 2ms, render: 39ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1770µs, render: 5ms)
+ GET /api/delivery-zone 200 in 5ms (compile: 1184µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/products 200 in 58ms (compile: 2ms, render: 56ms)
+ GET /api/categories 200 in 64ms (compile: 1573µs, render: 62ms)
+ GET /api/operational 200 in 54ms (compile: 1183µs, render: 53ms)
+ GET / 200 in 36ms (compile: 2ms, render: 34ms)
+prisma:query SELECT 1
+ GET /api/seed 200 in 6ms (compile: 2ms, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 7ms (compile: 2ms, render: 5ms)
+ GET /api/categories 200 in 54ms (compile: 2ms, render: 52ms)
+ GET /api/products 200 in 62ms (compile: 5ms, render: 57ms)
+ GET /api/operational 200 in 43ms (compile: 1945µs, render: 41ms)
+ GET / 200 in 29ms (compile: 1954µs, render: 27ms)
+ GET /api/seed 200 in 7ms (compile: 1664µs, render: 5ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 5ms (compile: 1653µs, render: 4ms)
+ GET /api/products 200 in 57ms (compile: 1668µs, render: 55ms)
+ GET /api/categories 200 in 60ms (compile: 1230µs, render: 59ms)
+ GET /api/operational 200 in 41ms (compile: 2ms, render: 39ms)
+ GET / 200 in 89ms (compile: 54ms, render: 35ms)
+ GET / 200 in 19ms (compile: 2ms, render: 17ms)
+ GET / 200 in 121ms (compile: 2ms, render: 119ms)
+ GET / 200 in 28ms (compile: 2ms, render: 25ms)
+ GET / 200 in 28ms (compile: 15ms, render: 13ms)
+ GET / 200 in 15ms (compile: 2ms, render: 13ms)
+ GET / 200 in 66ms (compile: 2ms, render: 63ms)
+ GET / 200 in 66ms (compile: 16ms, render: 50ms)
+ GET / 200 in 37ms (compile: 2ms, render: 35ms)
+ GET / 200 in 21ms (compile: 1809µs, render: 19ms)
+ GET / 200 in 14ms (compile: 1683µs, render: 13ms)
+ GET / 200 in 13ms (compile: 1658µs, render: 12ms)
+ GET / 200 in 16ms (compile: 1983µs, render: 14ms)
+ GET / 200 in 17ms (compile: 2ms, render: 15ms)
+ GET / 200 in 17ms (compile: 2ms, render: 15ms)
+ GET / 200 in 21ms (compile: 2ms, render: 19ms)
+ GET / 200 in 14ms (compile: 1763µs, render: 13ms)
+ GET / 200 in 15ms (compile: 1958µs, render: 13ms)
+ GET / 200 in 14ms (compile: 1884µs, render: 12ms)
+ GET / 200 in 14ms (compile: 1860µs, render: 13ms)
+ GET / 200 in 15ms (compile: 1816µs, render: 13ms)
+ GET / 200 in 33ms (compile: 1904µs, render: 31ms)
+ GET / 200 in 15ms (compile: 1782µs, render: 13ms)
+ GET / 200 in 41ms (compile: 2ms, render: 39ms)
+ GET / 200 in 26ms (compile: 13ms, render: 12ms)
+ GET / 200 in 27ms (compile: 1928µs, render: 25ms)
+ GET / 200 in 14ms (compile: 1864µs, render: 12ms)
+ GET / 200 in 45ms (compile: 1758µs, render: 44ms)
+ GET / 200 in 23ms (compile: 2ms, render: 20ms)
+ GET / 200 in 28ms (compile: 1956µs, render: 26ms)
+ GET / 200 in 14ms (compile: 1667µs, render: 13ms)
+ GET / 200 in 13ms (compile: 1673µs, render: 11ms)
+ GET /api/seed 200 in 50ms (compile: 42ms, render: 8ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 94ms (compile: 2ms, render: 91ms)
+ GET / 200 in 41ms (compile: 14ms, render: 27ms)
+ GET / 200 in 42ms (compile: 3ms, render: 40ms)
+ GET / 200 in 41ms (compile: 25ms, render: 17ms)
+ GET / 200 in 17ms (compile: 2ms, render: 15ms)
+ GET /api/delivery-zone 200 in 33ms (compile: 24ms, render: 10ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET / 200 in 36ms (compile: 2ms, render: 33ms)
+ GET / 200 in 19ms (compile: 2ms, render: 17ms)
+ GET / 200 in 19ms (compile: 3ms, render: 16ms)
+ GET /api/products 200 in 437ms (compile: 47ms, render: 390ms)
+ GET /api/categories 200 in 375ms (compile: 22ms, render: 354ms)
+ GET /api/operational 200 in 349ms (compile: 24ms, render: 326ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1591µs, render: 4ms)
+ GET / 200 in 41ms (compile: 2ms, render: 39ms)
+ GET /api/categories 200 in 60ms (compile: 1726µs, render: 58ms)
+ GET /api/operational 200 in 42ms (compile: 1602µs, render: 40ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 6ms (compile: 1789µs, render: 4ms)
+ GET /api/products 200 in 61ms (compile: 1661µs, render: 59ms)
+ GET /api/seed 200 in 7ms (compile: 3ms, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 10ms (compile: 3ms, render: 7ms)
+ GET /api/operational 200 in 69ms (compile: 8ms, render: 62ms)
+ GET /api/products 200 in 71ms (compile: 3ms, render: 68ms)
+ GET /api/categories 200 in 64ms (compile: 4ms, render: 59ms)
+✓ Compiled in 142ms
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1772µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1723µs, render: 4ms)
+ GET /api/categories 200 in 58ms (compile: 1730µs, render: 56ms)
+ GET /api/delivery-zone 200 in 6ms (compile: 1583µs, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 41ms (compile: 1714µs, render: 39ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 5ms (compile: 1680µs, render: 4ms)
+ GET /api/delivery-zone 200 in 7ms (compile: 1574µs, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/categories 200 in 80ms (compile: 1317µs, render: 78ms)
+ GET /api/operational 200 in 39ms (compile: 1391µs, render: 38ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 5ms (compile: 1578µs, render: 4ms)
+ GET /api/categories 200 in 55ms (compile: 1583µs, render: 54ms)
+ GET /api/operational 200 in 40ms (compile: 1749µs, render: 38ms)
+ GET /api/products 200 in 56ms (compile: 1576µs, render: 54ms)
+ GET /api/products 200 in 55ms (compile: 2ms, render: 53ms)
+ GET /api/products 200 in 59ms (compile: 1680µs, render: 57ms)
+✓ Compiled in 119ms
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1812µs, render: 4ms)
+ GET /api/delivery-zone 200 in 8ms (compile: 2ms, render: 6ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 43ms (compile: 4ms, render: 38ms)
+ GET /api/categories 200 in 54ms (compile: 1347µs, render: 52ms)
+ GET /api/products 200 in 63ms (compile: 1366µs, render: 62ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 2ms, render: 3ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 5ms (compile: 1369µs, render: 4ms)
+ GET /api/operational 200 in 40ms (compile: 1715µs, render: 38ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 5ms (compile: 1540µs, render: 3ms)
+ GET /api/categories 200 in 82ms (compile: 1210µs, render: 80ms)
+ GET /api/products 200 in 54ms (compile: 1575µs, render: 52ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 5ms (compile: 1387µs, render: 3ms)
+ GET /api/categories 200 in 50ms (compile: 1610µs, render: 49ms)
+ GET /api/operational 200 in 40ms (compile: 2ms, render: 38ms)
+ GET /api/products 200 in 54ms (compile: 1596µs, render: 53ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 8ms (compile: 2ms, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 15ms (compile: 3ms, render: 12ms)
+ GET /api/delivery-zone 200 in 9ms (compile: 2ms, render: 7ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/products 200 in 59ms (compile: 6ms, render: 52ms)
+ GET /api/categories 200 in 65ms (compile: 10ms, render: 55ms)
+ GET /api/operational 200 in 52ms (compile: 5ms, render: 47ms)
+ GET /api/delivery-zone 200 in 7ms (compile: 2ms, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 41ms (compile: 2ms, render: 39ms)
+ GET /api/categories 200 in 59ms (compile: 5ms, render: 53ms)
+ GET /api/products 200 in 52ms (compile: 1865µs, render: 50ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1927µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 9ms (compile: 5ms, render: 4ms)
+ GET /api/operational 200 in 41ms (compile: 1874µs, render: 39ms)
+ GET /api/products 200 in 53ms (compile: 2ms, render: 51ms)
+ GET /api/categories 200 in 60ms (compile: 6ms, render: 54ms)
+✓ Compiled in 126ms
+prisma:query SELECT 1
+ GET /api/seed 200 in 6ms (compile: 1891µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 14ms (compile: 9ms, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1668µs, render: 4ms)
+ GET /api/products 200 in 53ms (compile: 1615µs, render: 52ms)
+ GET /api/operational 200 in 41ms (compile: 1662µs, render: 39ms)
+ GET /api/delivery-zone 200 in 5ms (compile: 1316µs, render: 3ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/categories 200 in 52ms (compile: 1773µs, render: 50ms)
+ GET /api/operational 200 in 42ms (compile: 1836µs, render: 41ms)
+ GET /api/products 200 in 54ms (compile: 1501µs, render: 53ms)
+ GET /api/delivery-zone 200 in 6ms (compile: 1586µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/categories 200 in 51ms (compile: 1243µs, render: 49ms)
+ GET /api/operational 200 in 40ms (compile: 1328µs, render: 38ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 6ms (compile: 1602µs, render: 4ms)
+ GET /api/categories 200 in 51ms (compile: 1584µs, render: 49ms)
+ GET /api/products 200 in 54ms (compile: 1277µs, render: 52ms)
+✓ Compiled in 187ms
+Failed to invoke remote function: Error: Function invoke failed with status 500: {"result":null,"error":"Page reader failed: request failed with status 504: \u003chtml\u003e\r\n\u003chead\u003e\u003ctitle\u003e504 Gateway Time-out\u003c/title\u003e\u003c/head\u003e\r\n\u003cbody\u003e\r\n\u003ccenter\u003e\u003ch1\u003e504 Gateway Time-out\u003c/h1\u003e\u003c/center\u003e\r\n\u003chr\u003e\u003ccenter\u003enginx/1.25.5\u003c/center\u003e\r\n\u003c/body\u003e\r\n\u003c/html\u003e\r\n"}
+    at async GET (src/app/api/news/route.ts:17:20)
+  15 |     
+  16 |     // Fetch the news page
+> 17 |     const result = await zai.functions.invoke('page_reader', {
+     |                    ^
+  18 |       url: 'https://bogorkab.go.id/berita'
+  19 |     });
+  20 |     
+Error fetching news: Error: Function invoke failed with status 500: {"result":null,"error":"Page reader failed: request failed with status 504: \u003chtml\u003e\r\n\u003chead\u003e\u003ctitle\u003e504 Gateway Time-out\u003c/title\u003e\u003c/head\u003e\r\n\u003cbody\u003e\r\n\u003ccenter\u003e\u003ch1\u003e504 Gateway Time-out\u003c/h1\u003e\u003c/center\u003e\r\n\u003chr\u003e\u003ccenter\u003enginx/1.25.5\u003c/center\u003e\r\n\u003c/body\u003e\r\n\u003c/html\u003e\r\n"}
+    at async GET (src/app/api/news/route.ts:17:20)
+  15 |     
+  16 |     // Fetch the news page
+> 17 |     const result = await zai.functions.invoke('page_reader', {
+     |                    ^
+  18 |       url: 'https://bogorkab.go.id/berita'
+  19 |     });
+  20 |     
+ GET /api/news 200 in 61s (compile: 122ms, render: 60s)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 2ms, render: 4ms)
+ GET /api/products 200 in 61ms (compile: 1885µs, render: 59ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 7ms (compile: 2ms, render: 5ms)
+ GET /api/operational 200 in 42ms (compile: 2ms, render: 40ms)
+ GET /api/categories 200 in 56ms (compile: 2ms, render: 54ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 8ms (compile: 2ms, render: 6ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 22ms (compile: 18ms, render: 4ms)
+ GET /api/products 200 in 55ms (compile: 2ms, render: 53ms)
+ GET /api/operational 200 in 48ms (compile: 3ms, render: 45ms)
+ GET /api/categories 200 in 64ms (compile: 6ms, render: 58ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 7ms (compile: 1923µs, render: 5ms)
+ GET /api/delivery-zone 200 in 6ms (compile: 2ms, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 42ms (compile: 2ms, render: 39ms)
+ GET /api/products 200 in 53ms (compile: 3ms, render: 50ms)
+ GET /api/categories 200 in 52ms (compile: 1939µs, render: 50ms)
+ GET /api/news 200 in 8.9s (compile: 2ms, render: 8.9s)
+ GET /api/placeholder/400/200 404 in 493ms (compile: 422ms, render: 72ms)
+✓ Compiled in 114ms
+ GET /api/news 200 in 8.9s (compile: 3ms, render: 8.9s)
+ GET /api/placeholder/400/200 404 in 35ms (compile: 5ms, render: 30ms)
+ GET /api/news 200 in 1062ms (compile: 2ms, render: 1060ms)
+ GET /api/placeholder/400/200 404 in 43ms (compile: 11ms, render: 33ms)
+ GET /api/news 200 in 1059ms (compile: 2ms, render: 1057ms)
+ GET /api/news 200 in 1051ms (compile: 1929µs, render: 1049ms)
+ GET /api/news 200 in 1293ms (compile: 1719µs, render: 1292ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 8ms (compile: 4ms, render: 4ms)
+ GET /api/products 200 in 57ms (compile: 1963µs, render: 55ms)
+ GET /api/categories 200 in 54ms (compile: 1480µs, render: 52ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 2ms, render: 4ms)
+ GET /api/products 200 in 54ms (compile: 1724µs, render: 52ms)
+ GET /api/news 200 in 1044ms (compile: 1969µs, render: 1042ms)
+ GET /api/delivery-zone 200 in 7ms (compile: 1956µs, render: 5ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 41ms (compile: 1897µs, render: 39ms)
+ GET /api/categories 200 in 55ms (compile: 1867µs, render: 53ms)
+ GET /api/delivery-zone 200 in 6ms (compile: 1772µs, render: 4ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 61ms (compile: 1616µs, render: 59ms)
+ GET /api/placeholder/400/200 404 in 52ms (compile: 5ms, render: 47ms)
+ GET /api/news 200 in 1011ms (compile: 1967µs, render: 1009ms)
+ GET /api/placeholder/400/200 404 in 31ms (compile: 4ms, render: 27ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 6ms (compile: 1691µs, render: 4ms)
+ GET /api/operational 200 in 54ms (compile: 5ms, render: 50ms)
+ GET /api/products 200 in 56ms (compile: 1800µs, render: 54ms)
+ GET /api/categories 200 in 58ms (compile: 1399µs, render: 56ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 7ms (compile: 3ms, render: 5ms)
+ GET /api/news 200 in 2.0s (compile: 1238µs, render: 2.0s)
+ GET /api/placeholder/400/200 404 in 31ms (compile: 5ms, render: 27ms)
+✓ Compiled in 118ms
+prisma:query SELECT 1
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 13ms (compile: 3ms, render: 10ms)
+ GET /api/products 200 in 68ms (compile: 4ms, render: 65ms)
+ GET /api/delivery-zone 200 in 9ms (compile: 2ms, render: 7ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/operational 200 in 51ms (compile: 9ms, render: 42ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 8ms (compile: 4ms, render: 4ms)
+ GET /api/categories 200 in 56ms (compile: 2ms, render: 53ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/seed 200 in 8ms (compile: 3ms, render: 5ms)
+ GET /api/operational 200 in 43ms (compile: 3ms, render: 40ms)
+ GET /api/products 200 in 56ms (compile: 1576µs, render: 54ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 7ms (compile: 1975µs, render: 5ms)
+ GET /api/categories 200 in 56ms (compile: 2ms, render: 54ms)
+ GET /api/operational 200 in 43ms (compile: 2ms, render: 41ms)
+prisma:query SELECT `main`.`DeliveryZone`.`id`, `main`.`DeliveryZone`.`zoneData` FROM `main`.`DeliveryZone` WHERE (`main`.`DeliveryZone`.`id` = ? AND 1=1) LIMIT ? OFFSET ?
+ GET /api/delivery-zone 200 in 6ms (compile: 2ms, render: 4ms)
+ GET /api/categories 200 in 55ms (compile: 2ms, render: 53ms)
+ GET /api/products 200 in 57ms (compile: 2ms, render: 55ms)
+ GET /api/news 200 in 2.4s (compile: 3ms, render: 2.4s)
+ GET /api/placeholder/400/200 404 in 47ms (compile: 5ms, render: 41ms)
+ GET /api/news 200 in 985ms (compile: 1808µs, render: 984ms)
+ GET /api/placeholder/400/200 404 in 33ms (compile: 5ms, render: 28ms)
+ GET /api/news 200 in 962ms (compile: 5ms, render: 957ms)
+ GET /api/placeholder/400/200 404 in 35ms (compile: 5ms, render: 31ms)
+==========================================
+[2026-03-19 10:24:51] Starting: bun install
+==========================================
+[BUN] Installing dependencies...
+[0.10ms] ".env"
+bun install v1.3.10 (30e609e0)
+
+Checked 1057 installs across 1111 packages (no changes) [74.00ms]
+==========================================
+[2026-03-19 10:24:51] Completed: bun install
+[LOG] Step: bun install | Duration: 0s
+==========================================
+
+==========================================
+[2026-03-19 10:24:51] Starting: bun run db:push
+==========================================
+[BUN] Setting up database...
+$ prisma db push
+Failed to load config file "/home/z/my-project" as a TypeScript/JavaScript module. Error: Error: ENOTDIR: not a directory, lstat '/home/z/my-project/.config/prisma'
+error: script "db:push" exited with code 1
+==========================================
+[2026-03-22 12:04:31] Starting: bun install
+==========================================
+[BUN] Installing dependencies...
+[0.02ms] ".env"
+bun install v1.3.10 (30e609e0)
+
+Checked 1057 installs across 1111 packages (no changes) [29.00ms]
+==========================================
+[2026-03-22 12:04:31] Completed: bun install
+[LOG] Step: bun install | Duration: 0s
+==========================================
+
+==========================================
+[2026-03-22 12:04:31] Starting: bun run db:push
+==========================================
+[BUN] Setting up database...
+$ prisma db push
+Failed to load config file "/home/z/my-project" as a TypeScript/JavaScript module. Error: Error: ENOTDIR: not a directory, lstat '/home/z/my-project/.config/prisma'
+error: script "db:push" exited with code 1
+==========================================
+[2026-03-24 09:48:45] Starting: bun install
+==========================================
+[BUN] Installing dependencies...
+[0.11ms] ".env"
+bun install v1.3.10 (30e609e0)
+
+Checked 1057 installs across 1111 packages (no changes) [49.00ms]
+==========================================
+[2026-03-24 09:48:45] Completed: bun install
+[LOG] Step: bun install | Duration: 0s
+==========================================
+
+==========================================
+[2026-03-24 09:48:45] Starting: bun run db:push
+==========================================
+[BUN] Setting up database...
+$ prisma db push
+Failed to load config file "/home/z/my-project" as a TypeScript/JavaScript module. Error: Error: ENOTDIR: not a directory, lstat '/home/z/my-project/.config/prisma'
+error: script "db:push" exited with code 1
