@@ -16,14 +16,38 @@ interface Product {
   stock?: number;
 }
 
+// In-memory cache for products
+let cachedProducts: Product[] | null = null;
+let cacheTimestamp = 0;
+const CACHE_DURATION = 30 * 1000; // 30 seconds cache
+
 export async function GET() {
   try {
+    const now = Date.now();
+    
+    // Return cached data if still valid
+    if (cachedProducts && (now - cacheTimestamp) < CACHE_DURATION) {
+      return NextResponse.json(cachedProducts, {
+        headers: {
+          'Cache-Control': 'public, s-maxage=30, stale-while-revalidate=120',
+          'X-Cache': 'HIT'
+        }
+      });
+    }
+
     const db = getFirebaseDatabase();
     const productsRef = ref(db, 'products');
     const snapshot = await get(productsRef);
     
     if (!snapshot.exists()) {
-      return NextResponse.json([]);
+      cachedProducts = [];
+      cacheTimestamp = now;
+      return NextResponse.json([], {
+        headers: {
+          'Cache-Control': 'public, s-maxage=30, stale-while-revalidate=120',
+          'X-Cache': 'MISS'
+        }
+      });
     }
     
     const data = snapshot.val();
@@ -37,9 +61,29 @@ export async function GET() {
     // Filter active products
     const activeProducts = products.filter(p => p.isActive !== false);
     
-    return NextResponse.json(activeProducts);
+    // Update cache
+    cachedProducts = activeProducts;
+    cacheTimestamp = now;
+    
+    return NextResponse.json(activeProducts, {
+      headers: {
+        'Cache-Control': 'public, s-maxage=30, stale-while-revalidate=120',
+        'X-Cache': 'MISS'
+      }
+    });
   } catch (error) {
     console.error('Error fetching products from Firebase:', error);
+    
+    // Return stale cache on error if available
+    if (cachedProducts) {
+      return NextResponse.json(cachedProducts, {
+        headers: {
+          'Cache-Control': 'public, s-maxage=60',
+          'X-Cache': 'STALE'
+        }
+      });
+    }
+    
     return NextResponse.json({ error: 'Failed to fetch products' }, { status: 500 });
   }
 }
@@ -72,6 +116,10 @@ export async function POST(request: Request) {
     
     await set(newProductRef, productData);
     
+    // Invalidate cache
+    cachedProducts = null;
+    cacheTimestamp = 0;
+    
     return NextResponse.json({
       id: newId,
       ...productData,
@@ -99,6 +147,10 @@ export async function PUT(request: Request) {
       updatedAt: new Date().toISOString(),
     });
     
+    // Invalidate cache
+    cachedProducts = null;
+    cacheTimestamp = 0;
+    
     return NextResponse.json({ success: true, id });
   } catch (error) {
     console.error('Error updating product in Firebase:', error);
@@ -119,6 +171,10 @@ export async function DELETE(request: Request) {
     const productRef = ref(db, `products/${id}`);
     
     await remove(productRef);
+    
+    // Invalidate cache
+    cachedProducts = null;
+    cacheTimestamp = 0;
     
     return NextResponse.json({ success: true, id });
   } catch (error) {
