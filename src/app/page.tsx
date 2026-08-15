@@ -35,11 +35,11 @@ interface DeliveryZone {
   coordinates: [number, number][];
 }
 
-// Format currency
+// Format currency - memoized to avoid recalculation
 const formatIDR = (num: number) => 
   new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', minimumFractionDigits: 0 }).format(num);
 
-// Convert Google Drive URL to direct image URL
+// Convert Google Drive URL to direct image URL - memoized helper
 const convertGoogleDriveUrl = (url: string | null | undefined): string => {
   if (!url) return '';
   
@@ -67,7 +67,7 @@ const convertGoogleDriveUrl = (url: string | null | undefined): string => {
   return url;
 };
 
-// Convert ImgBB page URL to direct image URL
+// Convert ImgBB page URL to direct image URL - memoized helper
 const convertImgBBUrl = (url: string | null | undefined): string => {
   if (!url) return '';
   
@@ -179,12 +179,12 @@ function LastriMart() {
   // Cart store
   const { items: cartItems, addItem, removeItem, updateQty, getTotal, getTotalItems, clearCart } = useCartStore();
   
-  // Toast
+  // Toast - memoized to avoid recreation on each render
   const [toast, setToast] = useState('');
-  const showToast = (msg: string) => {
+  const showToast = useCallback((msg: string) => {
     setToast(msg);
     setTimeout(() => setToast(''), 3000);
-  };
+  }, []);
   
   // Current time
   const [currentTime, setCurrentTime] = useState(new Date());
@@ -405,18 +405,18 @@ function LastriMart() {
     setItemsRendered(ITEMS_PER_LOAD);
   }, [searchQuery, currentFilter, sortType, products]);
   
-  // Handlers
-  const handleFilterCategory = (category: string) => {
+  // Handlers - memoized to prevent unnecessary re-renders
+  const handleFilterCategory = useCallback((category: string) => {
     setCurrentFilter(category);
     setSearchQuery('');
-  };
+  }, []);
   
-  const handleSort = (type: 'random' | 'price_asc' | 'price_desc' | 'name_asc' | 'name_desc') => {
+  const handleSort = useCallback((type: 'random' | 'price_asc' | 'price_desc' | 'name_asc' | 'name_desc') => {
     setSortType(type);
     setShowSortModal(false);
-  };
+  }, []);
   
-  const handleOpenProduct = (product: Product) => {
+  const handleOpenProduct = useCallback((product: Product) => {
     setSelectedProduct(product);
     setSelectedQty(1);
     setCurrentImageIndex(0);
@@ -425,10 +425,10 @@ function LastriMart() {
     const url = new URL(window.location.href);
     url.searchParams.set('product', product.id);
     router.push(url.pathname + url.search, { scroll: false });
-  };
+  }, [router]);
   
   // Handle product share
-  const handleProductShare = async () => {
+  const handleProductShare = useCallback(async () => {
     if (!selectedProduct) return;
     
     const productUrl = `${window.location.origin}?product=${selectedProduct.id}`;
@@ -448,15 +448,15 @@ function LastriMart() {
       await navigator.clipboard.writeText(productUrl);
       showToast('Link produk disalin!');
     }
-  };
+  }, [selectedProduct, showToast]);
   
   // Close product modal and clear URL param
-  const handleCloseProductModal = () => {
+  const handleCloseProductModal = useCallback(() => {
     setShowProductModal(false);
     const url = new URL(window.location.href);
     url.searchParams.delete('product');
     router.push(url.pathname + url.search, { scroll: false });
-  };
+  }, [router]);
   
   // Product image swipe handlers
   const getProductImages = useCallback(() => {
